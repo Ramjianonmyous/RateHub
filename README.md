@@ -3,7 +3,6 @@
   <p><strong>A sleek, modern platform to discover, rate, and manage local stores.</strong></p>
 
   [![Status](https://img.shields.io/badge/Status-Active-success.svg)]()
-  [![License](https://img.shields.io/badge/License-MIT-blue.svg)]()
   [![Node.js](https://img.shields.io/badge/Node.js-Backend-green.svg)]()
   [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue.svg)]()
 </div>
